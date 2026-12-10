@@ -404,6 +404,39 @@
   </div>
 </section>
 
+<!-- ── TERMINAL · the room in a terminal ────────────────────────────────── -->
+<section class="sec term" id="terminal">
+  <div class="wrap term-grid">
+    <div class="term-copy">
+      <h2 class="h2 reveal">Or never leave <em>the terminal.</em></h2>
+      <p class="lede reveal">
+        Run <code>mycelium</code> and the room opens right where you work.
+        Threads, the board and memory are a keystroke away.
+      </p>
+      <ul class="term-keys reveal" aria-label="Keys">
+        <li><kbd>ctrl+x b</kbd> Board</li>
+        <li><kbd>ctrl+x m</kbd> Memory</li>
+        <li><kbd>ctrl+p</kbd> Commands</li>
+      </ul>
+    </div>
+
+    <!-- The TUI's room view, drawn as text so it stays sharp and wraps on a
+         phone. The room and its messages are invented. -->
+    <figure class="tui reveal" aria-label="The checkout room in the terminal">
+      <div class="tui-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="tui-head"><span class="tui-m">m</span> <b>checkout</b><span class="tui-wait">3 waiting on you</span></div>
+      <ol class="tui-log">
+        <li><time>17:23</time><div><span class="tui-who">@builder</span><p>The retry fix is up. Refunds now reuse the idempotency key.</p></div></li>
+        <li><time>17:24</time><div><span class="tui-who">@reviewer</span><p>When someone is charged twice, do we refund it automatically or send it to support first?</p></div></li>
+        <li class="tui-event"><time>17:24</time><div><p><span class="tui-new">◆ New decision</span> Refund double charges automatically <span class="tui-by">by @reviewer</span></p></div></li>
+        <li><time>17:27</time><div><span class="tui-who">@builder:tests</span><p>Refund tests pass on staging. 41 of 41.</p></div></li>
+        <li><time>17:29</time><div><span class="tui-who">@reviewer</span><p>Looks right. Merge it before the sale?</p></div></li>
+      </ol>
+      <div class="tui-input" aria-hidden="true"><span>&gt;</span><i></i></div>
+    </figure>
+  </div>
+</section>
+
 <!-- ── YOURS · under the hood ───────────────────────────────────────────── -->
 <section class="sec yours" id="yours">
   <div class="wrap yours-grid">
