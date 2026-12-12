@@ -434,7 +434,7 @@ em { font-style: normal; }
 .reveal.in { opacity: 1; transform: none; }
 
 /* ── HOW · the pinned story: a step on the left, its picture on the right ── */
-.story { position: relative; height: 660vh; }
+.story { position: relative; height: 770vh; }
 .story-sticky {
   position: sticky;
   top: 0;
